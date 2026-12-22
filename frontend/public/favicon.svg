@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="uGrad" x1="10" y1="10" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="11" fill="url(#bgGrad)"/>
+  <rect x="0.75" y="0.75" width="38.5" height="38.5" rx="10.25" stroke="white" stroke-opacity="0.16" stroke-width="1.5"/>
+  <!-- Stylized geometric U mark -->
+  <path d="M11.5 13V21.5C11.5 26.1944 15.3056 30 20 30C24.6944 30 28.5 26.1944 28.5 21.5V16.5" stroke="url(#uGrad)" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Central rising intelligence node -->
+  <circle cx="20" cy="20" r="2.7" fill="#60A5FA"/>
+  <!-- Crisp AI spark glint -->
+  <path d="M28.5 7.5L29.6 10.4L32.5 11.5L29.6 12.6L28.5 15.5L27.4 12.6L24.5 11.5L27.4 10.4L28.5 7.5Z" fill="#93C5FD"/>
+</svg>

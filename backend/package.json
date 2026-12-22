@@ -1,0 +1,20 @@
+{
+  "name": "uniwork-ai-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend REST API for UniWork AI (Authentication, Employee CRUD, CSV Import/Export)",
+  "main": "src/server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
